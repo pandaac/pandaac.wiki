@@ -1,4 +1,16 @@
-## Laravel 4
-One-liner to install pandaac in a development environment.
+# Development Workflow
 
-    mkdir pandaac && cd pandaac && git clone https://github.com/pandaac/pandaac.git . && mkdir -p workbench/pandaac && cd workbench/pandaac && git clone https://github.com/pandaac-laravel4/bamboo.git bamboo && git clone https://github.com/pandaac-laravel4/tfs10.git tfs10 && git clone https://github.com/pandaac-laravel4/avesta.git avesta && git clone https://github.com/pandaac-laravel4/theme-retro.git theme-retro && cd bamboo && composer update && cd ../tfs10 && composer update && cd ../avesta && composer update && cd ../theme-retro && composer update && cd ../../.. && composer update && rm -rf vendor/pandaac && php artisan asset:publish --bench=pandaac/theme-retro
+## Apolune
+Traverse into a directory of your choice (e.g. `/var/www`) and run the following bash command to setup pandaac in a development workflow.
+
+> Please note that this is only intended for contributors and not server owners.
+
+```bash
+composer create-project pandaac/pandaac . dev-apolune \
+; git clone git@github.com:pandaac/apolune.git ../apolune \
+; rm -r vendor/pandaac/apolune \
+; ln -s ../../../apolune vendor/pandaac/apolune \
+; git clone git@github.com:pandaac/theme-tibia.git ../theme-tibia \
+; rm -r vendor/pandaac/theme-tibia \
+; ln -s ../../../theme-tibia vendor/pandaac/theme-tibia
+```
