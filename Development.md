@@ -9,3 +9,13 @@ composer clear-cache \
 ; ln -s www/vendor/pandaac/apolune apolune \
 ; ln -s www/vendor/pandaac/theme-tibia theme-tibia
 ```
+
+Once done, you'll have a folder structure that looks like this;
+```
+/var/www/pandaac
+    /apolune
+    /theme-tibia
+    /www
+```
+
+> It is important to note that you must commit any of your changes to the `apolune` and `theme-tibia` repositories before ever running the `composer update` command. Otherwise you are very likely to lose your changes.
