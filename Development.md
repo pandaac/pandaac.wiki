@@ -1,6 +1,4 @@
-# Development Workflow
-
-## Apolune
+## Apolune Workflow
 Traverse into a directory of your choice (e.g. `/var/www`) and run the following bash command to setup pandaac in a development workflow.
 
 > Please note that this is only intended for contributors and not server owners.
