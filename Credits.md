@@ -10,6 +10,11 @@ These are in no particular order, I appreciate everyone's contribution equally.
 
 > ---
 
+> #### [Red](https://otland.net/members/red.13708/)
+> He provided us with a list of all the available clients, and their respective download links from his website. Although this has yet to be utilised in pandaac, the effort is highly appreciated and will eventually be priceless if our plans go accordingly.
+
+> ---
+
 > #### Unofficial Testers & Issue Reporters
 > Anyone who has ever tested the AAC unofficially, or all those of you whom have contributed to the AAC by reporting issues, missing features or whatever the case may be, thank you ever so much!
 
