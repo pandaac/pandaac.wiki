@@ -10,7 +10,7 @@ These are in no particular order, I appreciate everyone's contribution equally.
 
 > ---
 
-> #### [Red](https://otland.net/members/red.13708/)
+> #### [Red](https://otland.net/members/red.13708/) <sub><sup>( [Tibia.sx](http://tibia.sx/) )</sup></sub>
 > He provided us with a list of all the available clients, and their respective download links from his website. Although this has yet to be utilised in pandaac, the effort is highly appreciated and will eventually be priceless if our plans go accordingly.
 
 > ---
