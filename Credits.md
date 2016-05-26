@@ -1,6 +1,6 @@
 ## Contributors
 These are in no particular order, I appreciate everyone's contribution equally.
-> #### [Cornex](https://otland.net/members/cornex.10032/) <sub><sup>( [GitHub](https://github.com/cornex) )</sup></sub>
+> #### [Cornex](https://otland.net/members/cornex.10032/) <sub><sup>( [GitHub](https://github.com/eklundkristoffer) )</sup></sub>
 > Contributed to certain areas (e.g. the news & library packages), gathering resources and generally being the guy whom I would discuss methods & ideas with.
 
 ## Special Mentions
